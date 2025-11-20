@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette -->
+    <color name="indigo_900">#0E1A4F</color>
+    <color name="indigo_700">#1C2E8A</color>
+    <color name="indigo_500">#3949AB</color>
+    <color name="indigo_200">#9FA8DA</color>
+    <color name="indigo_50">#EEF2FF</color>
+    <color name="emerald_400">#2ED7A4</color>
+    <color name="emerald_600">#14A37F</color>
+    <color name="amber_400">#FFB648</color>
+    <color name="slate_900">#111827</color>
+    <color name="slate_600">#5F6B7C</color>
+    <color name="card_surface">#FDFDFE</color>
+</resources>
